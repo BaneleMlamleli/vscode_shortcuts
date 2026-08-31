@@ -6,8 +6,8 @@ If you have any other helpful shortcuts, feel free to add in the comments of thi
 
 ## Official List of all commands
 
-* [Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
-* [Mac](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
+- [Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+- [Mac](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
 
 ## Open/View
 
@@ -33,6 +33,7 @@ Ctrl+`
 ```
 
 Create New Terminal
+
 ```
 Shift+Ctrl+`
 Shift+Ctrl+`
@@ -41,21 +42,21 @@ Shift+Ctrl+`
 Toggle Sidebar
 
 ```bash
-Cmd+B 
+Cmd+B
 Ctrl+B
 ```
 
 Open New Window/Instance
 
 ```bash
-Shift+Cmd+N 
+Shift+Cmd+N
 Shift+Ctrl+N
 ```
 
 Close Window
 
 ```bash
-Cmd+W 
+Cmd+W
 Ctrl+W
 ```
 
@@ -69,6 +70,7 @@ Shift+Ctrl+E
 ```
 
 Open File/Folder From Sidebar
+
 ```
 Cmd+Down
 Ctrl+Down
@@ -77,7 +79,7 @@ Ctrl+Down
 Change File Tabs
 
 ```bash
-Ctrl+Tab 
+Ctrl+Tab
 Ctrl+PageUP
 ```
 
@@ -124,12 +126,14 @@ Ctrl+W
 ```
 
 Delete File
+
 ```
 Cmd+Delete
 Ctrl+Delete
 ```
 
 Reopen Files
+
 ```
 Shift+Cmd+T
 Shift+Ctrl+T
@@ -291,3 +295,9 @@ Cmd+Shift+O
 Ctrl+Shift+O
 ```
 
+Preview a Markdown
+
+```bash
+Cmd+Shift+V
+Ctrl+Shift+V
+```
